@@ -1,43 +1,105 @@
 # STD-MF-02 · Thiết kế bố cục biểu mẫu và xem trước
 
-**Bản nháp do Tuấn rà soát trong NIC-8** · Nguồn chính là `Studio/REQUIREMENTS.md` mục 3, 5, 6, 8 và 12. Truy vết đến STD-FR-02, STD-RQ-CORE-02 và STD-AC-02.
+**Phụ trách rà soát:** Tuấn (NIC-8) · **Nguồn:** `Studio/REQUIREMENTS.md` (`STD-FR-02`, `STD-RQ-CORE-02`, `STD-AC-02`) · **Nền tảng:** Odoo 19.0 Community.
 
-## Mục đích và ranh giới
+> Ghi chú: Tài liệu này dùng để nhóm rà soát thiết kế cho luồng `STD-MF-02`. Các mục `G0-1`–`G0-6` trong [Fit-Gap](Fit-Gap.md) đang chờ chốt và 18 ca kiểm thử trong [ma trận kiểm thử](../testing/README.md) chưa chạy do chưa cài add-on `erp_studio_student`.
 
-Là người thiết kế nghiệp vụ, tôi muốn sắp xếp các trường trên một bản nháp và xem thử dưới từng vai trò để phát hiện lỗi bố cục hoặc lộ dữ liệu trước khi xin duyệt.
+## 1. Mục đích và ranh giới
 
-**Điều kiện bắt đầu.** Người thiết kế đã đăng nhập, có quyền với công ty và biểu mẫu, có ít nhất một trường được phép dùng. Máy chủ lấy thông tin quyền hiện tại. Chọn vai trò mẫu chỉ giới hạn thêm quyền xem.
+Là **Người thiết kế**, tôi muốn sắp xếp lại trường trên biểu mẫu có sẵn, đặt điều kiện ẩn/hiện, xem thử theo từng vai trò rồi lưu bản nháp để kiểm tra bố cục và quyền xem trước khi đưa đi duyệt.
 
-**Kết quả cuối.** Hệ thống lưu được cấu hình nháp, phiên bản nền và mô tả tác động. Người dùng khác vẫn làm việc trên biểu mẫu hiện hành. Đề xuất trường mới thuộc STD-MF-01. Quy trình duyệt và công bố thuộc STD-MF-04.
+- **Tác nhân:** Chỉ có một tác nhân là **Người thiết kế** (đã đăng nhập và có quyền cấu hình biểu mẫu được chọn).
+- **Vai trò mẫu và bản ghi mẫu:** Là dữ liệu người thiết kế chọn trong lúc xem trước (`UC-04`), không phải tác nhân riêng.
+- **Tách phạm vi:** `STD-MF-02` chỉ làm tới bước lưu bản nháp kèm mô tả tác động, không sửa `ir.ui.view` đang chạy. Tạo trường mới thuộc `STD-MF-01`, còn duyệt và công bố thuộc `STD-MF-04`.
 
 ![Người thiết kế và năm ca sử dụng](diagrams/UC-02.svg)
 
-## Năm ca sử dụng
+## 2. Ví dụ dùng chung của nhóm
 
-| Mã | Trước khi thực hiện | Người thiết kế và hệ thống | Kết quả quan sát được |
-|---|---|---|---|
-| UC-01 | Được phép thiết kế | Chọn mô hình, biểu mẫu và phiên bản nền. Hệ thống kiểm tra quyền và đọc mô tả trường. | Có mã biểu mẫu, dấu phiên bản và danh sách trường hợp lệ. |
-| UC-02 | Đã chọn được biểu mẫu | Gom trường vào nhóm, đổi vị trí, thứ tự nhập và kiểu hiển thị (widget). | Bản làm việc thể hiện thứ tự mới, chưa sửa màn hình thật. |
-| UC-03 | Đã có trường đích | Chọn trường nguồn, toán tử và giá trị có kiểu. Máy chủ đối chiếu kiểu và danh sách cho phép. | Điều kiện hợp lệ hoặc thông báo cách sửa. Có thể bỏ điều kiện nếu trường luôn hiện. |
-| UC-04 | Cấu hình hợp lệ và có dữ liệu giả | Chọn mẫu, xem lần lượt theo R1 và R2. Máy chủ lọc quyền trước khi trả kết quả. | Mỗi vai trò chỉ nhận các trường được xem. Có thể trở lại UC-02. |
-| UC-05 | Đã xem trước bản đang sửa | Nhập tác động, yêu cầu lưu. Hệ thống đối chiếu lại quyền và hai phiên bản, sau đó ghi trong một giao dịch. | Có mã nháp và phiên bản mới, giữ nguyên dữ liệu nghiệp vụ. |
+Cả nhóm thống nhất dùng biểu mẫu Liên hệ (`res.partner`, Form View `base.view_partner_form`) với 4 trường: `name`, `phone`, `email` (kiểu `char`) và `is_company` (kiểu `boolean`). Quy tắc minh họa là chỉ hiện **Điện thoại** khi `is_company = true`.
 
-## Ví dụ để cả nhóm vẽ cùng một tình huống
+- **Mẫu M1 (Công ty Mẫu):** `is_company = true`, Điện thoại `000 000 0000`, Email `demo@example.invalid`.
+- **Mẫu M2 (Cá nhân):** `is_company = false`, dùng dữ liệu giả.
 
-Mẫu M1 là **Công ty Mẫu**, Điện thoại `000 000 0000`, Email `demo@example.invalid` và `is_company = true`. Mẫu M2 là một liên hệ cá nhân giả với `is_company = false`. Quy tắc minh họa chỉ hiển thị Điện thoại nếu liên hệ là doanh nghiệp.
-
-| Quyền giả lập | M1 · Doanh nghiệp | M2 · Cá nhân |
+| Vai trò mẫu (đề xuất) | M1 · Doanh nghiệp | M2 · Cá nhân |
 |---|---|---|
-| R1 · Được xem Email | Tên, Điện thoại, Email | Tên, Email |
-| R2 · Bị giới hạn Email | Tên, Điện thoại | Tên |
+| **R1** · Được xem Email | Tên, Điện thoại, Email | Tên, Email |
+| **R2** · Bị giới hạn Email | Tên, Điện thoại | Tên |
 
-Bảng giả định người thiết kế có quyền với cả ba trường. Nếu quyền thật hẹp hơn, máy chủ tiếp tục thu hẹp kết quả. R1 và R2 là vai trò thử nghiệm đề xuất. Odoo chưa được cấu hình hai vai trò này.
+`R1`, `R2` và `M1`, `M2` là dữ liệu minh họa để cả nhóm vẽ thống nhất, chưa cấu hình sẵn trên Odoo (chờ chốt ở `G0-2`, `G0-3`). Nếu tài khoản người thiết kế thực tế không có quyền xem Email thì chọn `R1` vẫn không thấy Email (`TC-10`). Cờ bắt buộc ở cấp model của cả 4 trường này đều là `false` nên khi thử nhánh trường bắt buộc bị ẩn sẽ dùng một trường bắt buộc giả lập riêng (`TC-12`).
 
-## Ngoại lệ và tiêu chí chấp nhận
+## 3. Tóm tắt 5 thao tác (khớp `Traceability` và `FLOW-02`)
 
-- **Thiếu quyền.** Từ chối thao tác kể cả khi gọi trực tiếp. Khi chuyển từ R1 sang R2, gỡ ngay dữ liệu xem trước của R1. STD-AC-02 yêu cầu không để lộ Email qua phản hồi, lỗi hay dữ liệu cũ.
-- **Điều kiện không hợp lệ.** Trường đã xóa, sai mô hình, sai kiểu, widget hoặc toán tử ngoài danh sách phải gây lỗi rõ ràng. Không diễn giải chuỗi người dùng nhập thành mã thực thi. Không đưa bản lỗi sang công bố.
-- **Trường bắt buộc bị ẩn và chưa có giá trị.** Cảnh báo và chặn duyệt. Thiết kế đề xuất vẫn cho lưu nháp để sửa. Dùng một trường bắt buộc giả lập riêng khi kiểm tra nhánh này.
-- **Bản nền hoặc bản nháp đã thay đổi.** Báo xung đột và giữ bản mới hơn. Khi gửi lại cùng yêu cầu sau sự cố mạng, không được tạo thêm bản ghi hoặc tăng phiên bản lần thứ hai.
+| Mã | Tên thao tác | Màn hình | Tác động chính | Ca kiểm thử |
+|---|---|---|---|---|
+| `UC-01` | Chọn biểu mẫu và phiên bản nền | `UI-01` | Kiểm tra quyền, đọc schema và lấy `base_revision` | `TC-01`, `TC-02` |
+| `UC-02` | Sắp xếp trường, nhóm, widget và thứ tự nhập | `UI-02` | Xếp nhóm, vị trí, thứ tự Tab, chọn widget hợp lệ | `TC-03`, `TC-04` |
+| `UC-03` | Cấu hình điều kiện hiển thị | `UI-02` | Đặt `VisibilityRule` theo toán tử cho phép, kiểm tra kiểu | `TC-04`–`TC-07` |
+| `UC-04` | Xem trước theo vai trò với bản ghi mẫu | `UI-03` | Xem thử theo `R1`/`R2` và `M1`/`M2` đã lọc quyền tại server | `TC-08`–`TC-11`, `TC-18` |
+| `UC-05` | Lưu bản nháp kèm mô tả tác động | `UI-04` | Lưu `LayoutDraft`, kiểm tra `version`, `base_revision`, `request_key` | `TC-11`–`TC-17` |
 
-Xem [ma trận kiểm tra](../testing/README.md) và [các giả định đang chờ quyết định](Fit-Gap.md).
+## 4. Đặc tả chi tiết từng thao tác
+
+### `UC-01` · Chọn biểu mẫu và phiên bản nền (`UI-01`)
+- **Tiền điều kiện:** Người thiết kế đã đăng nhập và có quyền cấu hình biểu mẫu được chọn trong công ty hiện tại.
+- **Luồng chính:**
+  1. Người thiết kế chọn mô hình và Form View trên `UI-01`.
+  2. Máy chủ kiểm tra quyền, phạm vi công ty và kiểm tra view có thuộc danh sách được phép tùy biến không.
+  3. Máy chủ gọi `get_form_schema` (chỉ đọc) để lấy danh sách trường, kiểu dữ liệu, widget được phép và dấu phiên bản nền `base_revision`.
+  4. Giao diện mở phiên chỉnh sửa tạm hoặc nạp lại bản nháp đã lưu trước đó (chưa tự tạo bản nháp mới trong DB).
+- **Ngoại lệ:** Thiếu quyền, khác công ty hoặc view ngoài phạm vi thì từ chối và không trả cấu trúc biểu mẫu. Nếu bản nền không đọc được hoặc vừa thay đổi thì báo lỗi để tải lại.
+- **Kết quả kiểm tra được:** Hiển thị đúng biểu mẫu, `base_revision` và các trường được phép dùng; không sửa màn hình đang chạy và không tự sinh bản nháp mới (`TC-01`, `TC-02`, `TC-11`).
+
+### `UC-02` · Sắp xếp trường, nhóm, widget và thứ tự nhập (`UI-02`)
+- **Tiền điều kiện:** Đã chọn được biểu mẫu và nhận danh sách trường hợp lệ từ `UC-01`.
+- **Luồng chính:**
+  1. Người thiết kế kéo/chọn các trường hợp lệ vào nhóm (`group_name`), chỉnh vị trí (`position`), thứ tự bấm Tab (`tab_order`) và chọn `widget`.
+  2. Máy chủ kiểm tra trường còn tồn tại, đúng model, không trùng vị trí trong nhóm, không trùng thứ tự Tab và widget nằm trong danh sách cho phép (tương thích kiểu trường).
+  3. Bố cục mới được cập nhật trên vùng làm việc của `UI-02`.
+- **Ngoại lệ:** Trường đã xóa, khác model, widget ngoài danh sách hoặc trùng vị trí/thứ tự Tab thì báo đúng chỗ lỗi và không chấp nhận cấu hình sai. Nếu bố cục làm ẩn trường bắt buộc chưa có giá trị thì bật cảnh báo `BLOCK_APPROVAL`.
+- **Kết quả kiểm tra được:** Bố cục trên `UI-02` đổi đúng thứ tự và widget; cấu hình sai bị báo lỗi rõ chỗ cần sửa; form đang chạy giữ nguyên (`TC-03`, `TC-04`, `TC-12`).
+
+### `UC-03` · Cấu hình điều kiện hiển thị (`UI-02`)
+- **Tiền điều kiện:** Đã có các trường trên vùng thiết kế của `UI-02` (bước này có thể bỏ qua nếu trường luôn hiện).
+- **Luồng chính:**
+  1. Người thiết kế chọn trường đích, rồi chọn trường nguồn, toán tử và giá trị so sánh (ví dụ: hiện `phone` khi `is_company = true`).
+  2. Máy chủ kiểm tra trường nguồn còn tồn tại và cùng model với Form View, kiểm tra toán tử thuộc danh sách cho phép và đối chiếu kiểu giá trị (`type-check`).
+  3. Máy chủ từ chối mọi đoạn mã Python, SQL, JS, HTML tùy ý (không dùng `eval`).
+  4. Quy tắc hợp lệ được gắn vào phần tử bố cục tương ứng (`VisibilityRule`).
+- **Ngoại lệ:** Tham chiếu trường đã xóa, sai model, sai kiểu dữ liệu hoặc dùng toán tử không hỗ trợ thì từ chối và chỉ rõ chỗ sai. Nếu điều kiện làm ẩn trường bắt buộc chưa có giá trị thì phát cảnh báo `BLOCK_APPROVAL`.
+- **Kết quả kiểm tra được:** Điều kiện đúng chạy khớp với `M1`/`M2` khi xem trước; điều kiện sai kiểu hoặc tham chiếu trường đã mất bị chặn trước khi công bố (`TC-05`, `TC-06`, `TC-07`).
+
+### `UC-04` · Xem trước theo vai trò với bản ghi mẫu (`UI-03`)
+- **Tiền điều kiện:** Đã có bố cục đang sửa ở `UI-02` và dữ liệu mẫu `M1`/`M2`.
+- **Luồng chính:**
+  1. Người thiết kế chuyển sang `UI-03`, chọn vai trò mẫu (`R1` hoặc `R2`) từ danh sách máy chủ cấp và chọn bản ghi mẫu (`M1` hoặc `M2`).
+  2. Máy chủ gọi `PreviewService.preview` (chỉ đọc, không cần lưu nháp trước), kiểm tra quyền thật của người gọi, công ty hiện tại và vai trò mẫu (không tin ID quyền/công ty gửi tùy tiện từ trình duyệt).
+  3. Máy chủ áp dụng ACL, Record Rules và quyền cấp trường để lọc bỏ toàn bộ trường/dữ liệu ngoài quyền trước khi gửi phản hồi, tuyệt đối không dùng `sudo()`.
+  4. Giao diện hiển thị kết quả xem trước và cảnh báo (nếu có). Khi đổi giữa `R1` và `R2`, giao diện xóa ngay kết quả cũ và bỏ qua phản hồi đến muộn của lần gọi trước.
+  5. Nếu cần chỉnh lại bố cục, người thiết kế bấm quay về `UI-02`.
+- **Ngoại lệ:** Chọn vai trò/mẫu ngoài quyền hoặc gọi RPC trực tiếp trái phép thì từ chối. Nếu điều kiện hiển thị dựa trên trường mà vai trò mẫu không được đọc thì không đánh giá để tránh lộ gián tiếp (đề xuất loại luôn phần tử phụ thuộc khỏi phản hồi preview theo `TC-18`). Nếu thay đổi bố cục hoặc `base_revision` thì kết quả xem trước cũ không còn hiệu lực.
+- **Kết quả kiểm tra được:** Với `R2`, tên trường, nhãn và giá trị Email không xuất hiện trên cả màn hình `UI-03` lẫn phản hồi máy chủ; xem trước không tự tạo nháp và không làm đổi form đang dùng (`TC-08`–`TC-11`, `TC-18`).
+
+### `UC-05` · Lưu bản nháp kèm mô tả tác động (`UI-04`)
+- **Tiền điều kiện:** Đã chỉnh xong bố cục trên `UI-02` và xem trước ở `UI-03`.
+- **Phân biệt trạng thái:**
+  - **Lưu nháp (`Draft`):** Lưu cấu hình hiện tại vào kho nháp riêng (`LayoutDraft`, `LayoutItem`, `VisibilityRule`). Lưu nháp chưa có nghĩa là cấu hình đã hợp lệ để duyệt hay đã công bố.
+  - **Đủ điều kiện chuyển sang xem xét:** Bản nháp có đủ mô tả tác động, qua kiểm tra cấu trúc, khớp phiên bản và không có lỗi chặn.
+  - **Duyệt và công bố:** Thuộc riêng `STD-MF-04`, không xảy ra trong `UC-05`.
+- **Luồng chính:**
+  1. Người thiết kế nhập mô tả tác động (`impact`) rồi bấm lưu trên `UI-04`.
+  2. Giao diện gửi `LayoutDraft.save_draft` kèm **cấu hình gốc từ `UI-02`** (không lấy kết quả đã lọc của `R2` để ghi đè mất trường Email — `TC-14`), `base_revision`, `version` đã đọc và `request_key`.
+  3. Máy chủ kiểm tra lại quyền, công ty, kiểm tra `impact` không trống và đối chiếu `request_key` (gửi lặp cùng nội dung thì trả kết quả cũ, cùng khóa nhưng khác nội dung thì báo `KEY_CONFLICT`).
+  4. Máy chủ kiểm tra lại cấu hình, `base_revision` và `version`; nếu có trường bắt buộc bị ẩn chưa có giá trị thì gắn cảnh báo `BLOCK_APPROVAL`.
+  5. Trong một giao dịch duy nhất, máy chủ lưu `LayoutDraft` cùng các `LayoutItem`, `VisibilityRule` và tăng `version` (nếu lỗi giữa chừng thì hủy toàn bộ giao dịch — `TC-17`).
+  6. Trả về mã nháp, phiên bản mới và cảnh báo (nếu có); không ghi đè `ir.ui.view` đang sử dụng.
+- **Ngoại lệ:** Thiếu `impact` hoặc `request_key` thì không ghi và báo nội dung cần điền (`TC-13`). Nếu bản nền đổi hoặc có người khác vừa lưu phiên bản mới hơn thì báo xung đột, không ghi đè (`TC-15`).
+- **Kết quả kiểm tra được:** Lưu xong nhận được mã nháp và `version` mới, giữ đủ cấu hình gốc (không lưu giá trị mẫu `M1`/`M2`), form đang chạy giữ nguyên; gửi lại yêu cầu mạng không tạo trùng bản nháp (`TC-11`–`TC-17`).
+
+## 5. Hai tình huống cần chú ý và các mục chờ chốt G0
+
+- **Trường bị giới hạn quyền (`STD-AC-02`):** Điều kiện ẩn/hiện chỉ là hiển thị trên giao diện, không thay thế phân quyền. Máy chủ phải lọc dữ liệu cấm trước khi trả về, không dùng `sudo()`, không để vai trò mẫu mở rộng quyền thật của người gọi, và không để điều kiện hiển thị làm lộ gián tiếp giá trị bị ẩn (`TC-09`, `TC-10`, `TC-18`).
+- **Trường bắt buộc bị ẩn nhưng chưa có giá trị:** Nếu cho công bố thì người dùng cuối sẽ không thấy ô để nhập mà hệ thống vẫn bắt buộc lưu, gây kẹt thao tác. Vì vậy hệ thống phải báo rõ tên trường và gắn `BLOCK_APPROVAL` để chặn duyệt ở `STD-MF-04`. Phương án vẫn cho lưu `Draft` để sửa tiếp (theo `API-Contract` và `TC-12`) đang chờ chốt ở `G0-5`.
+- **Các mục cần chốt với nhóm trước khi code:** Toàn bộ 6 hạng mục `G0-1` đến `G0-6` được quản lý chung tại [Fit-Gap.md](Fit-Gap.md), gồm: phạm vi nghiệm thu (`G0-1`), xác minh 4 trường và view kế thừa của `res.partner` (`G0-2`), ma trận quyền `R1`/`R2` và dữ liệu `M1`/`M2` (`G0-3`), danh sách widget và toán tử DSL (`G0-4`), cấu trúc nhóm/quy tắc lưu nháp kèm `BLOCK_APPROVAL`/lịch sử `request_key`/cách đối chiếu hiệu lực xem trước (`G0-5`), và đường dẫn thư mục add-on trong Docker (`G0-6`).
+
+**Tài liệu đối chiếu:** [Fit-Gap](Fit-Gap.md) · [Traceability](Traceability.md) · [FLOW-02](diagrams/FLOW-02.svg) · [ACT-02](diagrams/ACT-02.svg) · [Data Dictionary](../SWD/Data-Dictionary.md) · [API Contract](../SWD/API-Contract.md) · [SEQ-Preview](../SWD/diagrams/SEQ-Preview.svg) · [SEQ-Save](../SWD/diagrams/SEQ-Save.svg) · [Ma trận kiểm thử](../testing/README.md).
