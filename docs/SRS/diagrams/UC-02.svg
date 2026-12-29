@@ -1,68 +1,91 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1130 765" width="1130" height="765" role="img" aria-labelledby="fig-title fig-desc">
-  <title id="fig-title">Ca sử dụng khi thiết kế biểu mẫu</title>
-  <desc id="fig-desc">STD-MF-02. Ca sử dụng. Bản nháp đề xuất cho Odoo 19 Community.</desc>
-  <rect width="1130" height="765" fill="#FFFFFF" />
-  <g id="n2">
-    <text x="565.0" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#000000">Sơ đồ ca sử dụng</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" role="img" aria-labelledby="fig-title fig-desc">
+  <title id="fig-title">Sơ đồ ca sử dụng — STD-MF-02</title>
+  <desc id="fig-desc">STD-MF-02. Ca sử dụng thiết kế bố cục biểu mẫu và xem trước trên Odoo 19 Community.</desc>
+  <rect width="1280" height="760" fill="#FFFFFF" />
+  <text x="640" y="38" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#000000">Sơ đồ ca sử dụng — STD-MF-02</text>
+  <text x="640" y="63" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="12" font-style="italic" fill="#000000">Truy vết: STD-FR-02 · STD-RQ-CORE-02 · STD-AC-02  |  Phạm vi bản nháp và sandbox (Odoo 19 Community)</text>
+  <rect x="255" y="82" width="565" height="650" fill="#FFFFFF" stroke="#000000" stroke-width="1.5" />
+  <text x="537.5" y="114" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#000000">Studio — Thiết kế bố cục và xem trước (STD-MF-02)</text>
+  <g id="designer" stroke="#000000" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="122" cy="342" r="17" fill="#FFFFFF" />
+    <line x1="122" y1="359" x2="122" y2="398" />
+    <line x1="92" y1="373" x2="152" y2="373" />
+    <line x1="122" y1="398" x2="94" y2="431" />
+    <line x1="122" y1="398" x2="150" y2="431" />
   </g>
-  <g transform="translate(0,-40)">
-    <g id="system">
-      <rect x="317" y="114" width="771" height="655" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="n4">
-      <text x="702.5" y="153.14" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">Thiết kế bố cục và xem trước</text>
-    </g>
-    <g id="designer">
-      <ellipse cx="152.0" cy="371.1666666666667" rx="19.166666666666668" ry="19.166666666666668" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <path d="M 152.0 390.3333333333333 V 429.05 M 114 404.9 H 190 M 114 467 L 152.0 429.05 L 190 467" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
-    </g>
-    <g id="n5">
-      <text x="152" y="507.48" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#000000">Người thiết kế</text>
-    </g>
-    <g id="n6">
-      <text x="152" y="545.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Có quyền cấu hình</text>
-      <text x="152" y="567.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">biểu mẫu đã chọn</text>
-    </g>
-    <g id="UC-01">
-      <ellipse cx="704.0" cy="225.0" rx="284.0" ry="48.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="704" y="220.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">UC-01</text>
-      <text x="704" y="242.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Chọn biểu mẫu và phiên bản nền</text>
-    </g>
-    <g id="n7">
-      <polyline points="190,404.9 420,225" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="UC-02">
-      <ellipse cx="704.0" cy="342.0" rx="284.0" ry="48.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="704" y="337.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">UC-02</text>
-      <text x="704" y="359.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Sắp xếp trường, nhóm, widget và thứ tự nhập</text>
-    </g>
-    <g id="n8">
-      <polyline points="190,404.9 420,342" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="UC-03">
-      <ellipse cx="704.0" cy="459.0" rx="284.0" ry="48.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="704" y="454.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">UC-03</text>
-      <text x="704" y="476.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Cấu hình điều kiện hiển thị</text>
-    </g>
-    <g id="n9">
-      <polyline points="190,404.9 420,459" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="UC-04">
-      <ellipse cx="704.0" cy="576.0" rx="284.0" ry="48.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="704" y="571.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">UC-04</text>
-      <text x="704" y="593.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Xem trước theo vai trò với bản ghi mẫu</text>
-    </g>
-    <g id="n10">
-      <polyline points="190,404.9 420,576" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="UC-05">
-      <ellipse cx="704.0" cy="693.0" rx="284.0" ry="48.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="704" y="688.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">UC-05</text>
-      <text x="704" y="710.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Lưu bản nháp kèm mô tả tác động</text>
-    </g>
-    <g id="n11">
-      <polyline points="190,404.9 420,693" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
+  <text x="122" y="458" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#000000">Người thiết kế</text>
+  <text x="122" y="481" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="13" fill="#000000">Có quyền cấu hình</text>
+  <text x="122" y="499" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="13" fill="#000000">biểu mẫu đã chọn</text>
+  <g stroke="#000000" stroke-width="1.4" fill="none">
+    <line x1="154" y1="364" x2="330" y2="182" />
+    <line x1="154" y1="370" x2="330" y2="290" />
+    <line x1="154" y1="376" x2="330" y2="398" />
+    <line x1="154" y1="382" x2="330" y2="506" />
+    <line x1="154" y1="388" x2="330" y2="614" />
+  </g>
+  <g id="UC-01">
+    <ellipse cx="537.5" cy="182" rx="207.5" ry="42" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    <text x="537.5" y="176" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#000000">UC-01</text>
+    <text x="537.5" y="197" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="14" fill="#000000">Chọn biểu mẫu và phiên bản nền</text>
+  </g>
+  <g id="UC-02">
+    <ellipse cx="537.5" cy="290" rx="207.5" ry="42" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    <text x="537.5" y="275" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#000000">UC-02</text>
+    <text x="537.5" y="295" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="13.5" fill="#000000">Sắp xếp trường, nhóm, widget</text>
+    <text x="537.5" y="313" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="13.5" fill="#000000">và thứ tự nhập</text>
+  </g>
+  <g id="UC-03">
+    <ellipse cx="537.5" cy="398" rx="207.5" ry="42" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    <text x="537.5" y="392" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#000000">UC-03</text>
+    <text x="537.5" y="413" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="14" fill="#000000">Cấu hình điều kiện hiển thị</text>
+  </g>
+  <g id="UC-04">
+    <ellipse cx="537.5" cy="506" rx="207.5" ry="42" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    <text x="537.5" y="491" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#000000">UC-04</text>
+    <text x="537.5" y="511" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="13.5" fill="#000000">Xem trước theo vai trò</text>
+    <text x="537.5" y="529" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="13.5" fill="#000000">với bản ghi mẫu</text>
+  </g>
+  <g id="UC-05">
+    <ellipse cx="537.5" cy="614" rx="207.5" ry="42" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    <text x="537.5" y="608" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#000000">UC-05</text>
+    <text x="537.5" y="629" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="14" fill="#000000">Lưu bản nháp kèm mô tả tác động</text>
+  </g>
+  <text x="537.5" y="708" text-anchor="middle" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="12" font-style="italic" fill="#000000">Bản nháp và sandbox tách biệt hoàn toàn với ir.ui.view đang vận hành.</text>
+  <g stroke="#000000" stroke-width="1.2" stroke-dasharray="6,4" fill="none">
+    <line x1="745" y1="290" x2="860" y2="195" />
+    <line x1="745" y1="386" x2="860" y2="262" />
+    <line x1="745" y1="506" x2="860" y2="429" />
+    <line x1="745" y1="614" x2="860" y2="629" />
+  </g>
+  <g id="note_rules">
+    <polygon points="860,140 1234,140 1248,154 1248,296 860,296" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+    <polyline points="1234,140 1234,154 1248,154" fill="none" stroke="#000000" stroke-width="1.2" />
+    <text x="874" y="164" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#000000">Kiểm tra tại máy chủ:</text>
+    <text x="874" y="187" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="11.5" fill="#000000">- Widget và toán tử DSL theo allowlist; cấm mã tùy ý.</text>
+    <text x="874" y="208" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="11.5" fill="#000000">- Trường đã xóa, sai model hoặc sai kiểu: báo lỗi.</text>
+    <text x="874" y="229" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="11.5" fill="#000000">- Trường Required bị ẩn, chưa có giá trị hiện tại/</text>
+    <text x="884" y="247" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="11.5" fill="#000000">mặc định hợp lệ: cảnh báo BLOCK_APPROVAL</text>
+    <text x="884" y="265" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="11.5" fill="#000000">(ngăn phê duyệt và công bố tại STD-MF-04).</text>
+  </g>
+  <g id="note_sample_role">
+    <polygon points="860,348 1234,348 1248,362 1248,510 860,510" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+    <polyline points="1234,348 1234,362 1248,362" fill="none" stroke="#000000" stroke-width="1.2" />
+    <text x="874" y="372" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#000000">Dữ liệu lựa chọn (không phải tác nhân):</text>
+    <text x="874" y="395" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="11.5" fill="#000000">- Vai trò mẫu (R1: xem Email; R2: giới hạn Email)</text>
+    <text x="884" y="413" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="11.5" fill="#000000">và bản ghi mẫu (M1: doanh nghiệp; M2: cá nhân)</text>
+    <text x="884" y="431" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="11.5" fill="#000000">là dữ liệu minh họa đề xuất, chờ chốt G0-3.</text>
+    <text x="874" y="454" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="11.5" fill="#000000">- Quyền xem trước lọc tại máy chủ, không vượt</text>
+    <text x="884" y="472" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="11.5" fill="#000000">quyền người gọi; không lộ dữ liệu (STD-AC-02).</text>
+  </g>
+  <g id="note_scope">
+    <polygon points="860,556 1234,556 1248,570 1248,718 860,718" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+    <polyline points="1234,556 1234,570 1248,570" fill="none" stroke="#000000" stroke-width="1.2" />
+    <text x="874" y="580" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#000000">Ranh giới phạm vi (ngoài STD-MF-02):</text>
+    <text x="874" y="603" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="11.5" fill="#000000">- Đề xuất/tạo trường mới thuộc STD-MF-01.</text>
+    <text x="874" y="624" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="11.5" fill="#000000">- Phê duyệt và công bố thuộc STD-MF-04</text>
+    <text x="884" y="642" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="11.5" fill="#000000">(do Người duyệt cấu hình thực hiện).</text>
+    <text x="874" y="665" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="11.5" fill="#000000">- UC-05 chỉ lưu bản nháp kèm mô tả tác động;</text>
+    <text x="884" y="683" font-family="Arial, DejaVu Sans, Helvetica, sans-serif" font-size="11.5" fill="#000000">giữ nguyên Form View đang vận hành (STD-FR-02).</text>
   </g>
 </svg>
