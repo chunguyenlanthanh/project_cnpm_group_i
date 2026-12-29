@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 790" width="1536" height="790" role="img" aria-labelledby="title description">
+  <title id="title">Sơ đồ phân rã chức năng (BFD) của STD-MF-02</title>
+  <desc id="description">Năm nhóm chức năng gồm chọn biểu mẫu và phiên bản nền, thiết kế bố cục, cấu hình điều kiện hiển thị, xem trước theo vai trò và lưu bản nháp. Mỗi nhóm có năm chức năng con.</desc>
+  <rect width="1536" height="790" fill="#FFFFFF" />
+  <g fill="none" stroke="#000000" stroke-width="1.6" stroke-linejoin="miter">
+    <path d="M768 100 V160 M164 130 H1372 M164 130 V160 M32 244 V728 M32 312 H50 M32 416 H50 M32 520 H50 M32 624 H50 M32 728 H50 M466 130 V160 M334 244 V728 M334 312 H352 M334 416 H352 M334 520 H352 M334 624 H352 M334 728 H352 M636 244 V728 M636 312 H654 M636 416 H654 M636 520 H654 M636 624 H654 M636 728 H654 M1070 130 V160 M938 244 V728 M938 312 H956 M938 416 H956 M938 520 H956 M938 624 H956 M938 728 H956 M1372 130 V160 M1240 244 V728 M1240 312 H1258 M1240 416 H1258 M1240 520 H1258 M1240 624 H1258 M1240 728 H1258" />
+  </g>
+  <g id="mf02">
+    <rect x="368" y="24" width="800" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="2" />
+    <text x="768" y="71.46" fill="#000000" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" xml:space="preserve">STD-MF-02  ·  Thiết kế bố cục biểu mẫu và xem trước</text>
+  </g>
+  <g id="fn1">
+    <rect x="22" y="160" width="284" height="84" stroke="#000000" fill="#FFFFFF" stroke-width="2" />
+    <text x="164" y="195.91" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve">1. Chọn biểu mẫu</text>
+    <text x="164" y="222.97" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve">và phiên bản nền</text>
+  </g>
+  <g id="fn1-1">
+    <rect x="50" y="274" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="178" y="306.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">1.1  Chọn mô hình</text>
+    <text x="178" y="331.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">dữ liệu</text>
+  </g>
+  <g id="fn1-2">
+    <rect x="50" y="378" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="178" y="410.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">1.2  Chọn biểu mẫu</text>
+    <text x="178" y="435.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">có sẵn</text>
+  </g>
+  <g id="fn1-3">
+    <rect x="50" y="482" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="178" y="514.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">1.3  Chọn phiên bản</text>
+    <text x="178" y="539.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">làm cơ sở chỉnh sửa</text>
+  </g>
+  <g id="fn1-4">
+    <rect x="50" y="586" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="178" y="618.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">1.4  Kiểm tra quyền</text>
+    <text x="178" y="643.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">thiết kế theo công ty</text>
+  </g>
+  <g id="fn1-5">
+    <rect x="50" y="690" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="178" y="722.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">1.5  Liệt kê các trường</text>
+    <text x="178" y="747.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">được phép dùng</text>
+  </g>
+  <g id="fn2">
+    <rect x="324" y="160" width="284" height="84" stroke="#000000" fill="#FFFFFF" stroke-width="2" />
+    <text x="466" y="195.91" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve">2. Thiết kế bố cục</text>
+    <text x="466" y="222.97" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve">biểu mẫu</text>
+  </g>
+  <g id="fn2-1">
+    <rect x="352" y="274" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="480" y="306.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">2.1  Chọn trường</text>
+    <text x="480" y="331.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">đưa vào biểu mẫu</text>
+  </g>
+  <g id="fn2-2">
+    <rect x="352" y="378" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="480" y="410.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">2.2  Gom trường và</text>
+    <text x="480" y="435.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">sắp xếp các nhóm</text>
+  </g>
+  <g id="fn2-3">
+    <rect x="352" y="482" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="480" y="514.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">2.3  Đặt vị trí từng</text>
+    <text x="480" y="539.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">trường trong nhóm</text>
+  </g>
+  <g id="fn2-4">
+    <rect x="352" y="586" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="480" y="618.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">2.4  Đặt thứ tự nhập</text>
+    <text x="480" y="643.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">bằng phím Tab</text>
+  </g>
+  <g id="fn2-5">
+    <rect x="352" y="690" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="480" y="722.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">2.5  Chọn kiểu hiển thị</text>
+    <text x="480" y="747.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">cho trường (widget)</text>
+  </g>
+  <g id="fn3">
+    <rect x="626" y="160" width="284" height="84" stroke="#000000" fill="#FFFFFF" stroke-width="2" />
+    <text x="768" y="195.91" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve">3. Cấu hình điều kiện</text>
+    <text x="768" y="222.97" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve">hiển thị</text>
+  </g>
+  <g id="fn3-1">
+    <rect x="654" y="274" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="782" y="306.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">3.1  Chọn trường</text>
+    <text x="782" y="331.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">cần ẩn hoặc hiện</text>
+  </g>
+  <g id="fn3-2">
+    <rect x="654" y="378" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="782" y="410.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">3.2  Chọn trường</text>
+    <text x="782" y="435.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">làm điều kiện</text>
+  </g>
+  <g id="fn3-3">
+    <rect x="654" y="482" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="782" y="514.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">3.3  Chọn toán tử</text>
+    <text x="782" y="539.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">được phép dùng</text>
+  </g>
+  <g id="fn3-4">
+    <rect x="654" y="586" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="782" y="618.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">3.4  Nhập giá trị</text>
+    <text x="782" y="643.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">để so sánh</text>
+  </g>
+  <g id="fn3-5">
+    <rect x="654" y="690" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="782" y="722.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">3.5  Kiểm tra kiểu dữ liệu</text>
+    <text x="782" y="747.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">và trường tham chiếu</text>
+  </g>
+  <g id="fn4">
+    <rect x="928" y="160" width="284" height="84" stroke="#000000" fill="#FFFFFF" stroke-width="2" />
+    <text x="1070" y="195.91" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve">4. Xem trước</text>
+    <text x="1070" y="222.97" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve">theo vai trò</text>
+  </g>
+  <g id="fn4-1">
+    <rect x="956" y="274" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="1084" y="306.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">4.1  Chọn vai trò và</text>
+    <text x="1084" y="331.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">bản ghi mẫu</text>
+  </g>
+  <g id="fn4-2">
+    <rect x="956" y="378" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="1084" y="410.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">4.2  Lọc dữ liệu theo</text>
+    <text x="1084" y="435.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">quyền thực và vai trò mẫu</text>
+  </g>
+  <g id="fn4-3">
+    <rect x="956" y="482" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="1084" y="514.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">4.3  Hiển thị bố cục</text>
+    <text x="1084" y="539.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">theo điều kiện đã đặt</text>
+  </g>
+  <g id="fn4-4">
+    <rect x="956" y="586" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="1084" y="618.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">4.4  Cảnh báo khi ẩn</text>
+    <text x="1084" y="643.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">trường bắt buộc còn trống</text>
+  </g>
+  <g id="fn4-5">
+    <rect x="956" y="690" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="1084" y="722.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">4.5  Xóa kết quả cũ</text>
+    <text x="1084" y="747.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">khi đổi vai trò</text>
+  </g>
+  <g id="fn5">
+    <rect x="1230" y="160" width="284" height="84" stroke="#000000" fill="#FFFFFF" stroke-width="2" />
+    <text x="1372" y="195.91" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve">5. Lưu bản nháp</text>
+    <text x="1372" y="222.97" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve">kèm mô tả tác động</text>
+  </g>
+  <g id="fn5-1">
+    <rect x="1258" y="274" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="1386" y="306.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">5.1  Nhập mô tả</text>
+    <text x="1386" y="331.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">tác động của thay đổi</text>
+  </g>
+  <g id="fn5-2">
+    <rect x="1258" y="378" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="1386" y="410.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">5.2  Kiểm tra lại quyền</text>
+    <text x="1386" y="435.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">và cấu hình</text>
+  </g>
+  <g id="fn5-3">
+    <rect x="1258" y="482" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="1386" y="514.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">5.3  Phát hiện xung đột</text>
+    <text x="1386" y="539.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">phiên bản</text>
+  </g>
+  <g id="fn5-4">
+    <rect x="1258" y="586" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="1386" y="618.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">5.4  Ngăn lưu trùng</text>
+    <text x="1386" y="643.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">khi gửi lại yêu cầu</text>
+  </g>
+  <g id="fn5-5">
+    <rect x="1258" y="690" width="256" height="76" stroke="#000000" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="1386" y="722.46" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">5.5  Ghi bản nháp</text>
+    <text x="1386" y="747.06" fill="#000000" font-family="Arial, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" xml:space="preserve">kèm số phiên bản</text>
+  </g>
+</svg>

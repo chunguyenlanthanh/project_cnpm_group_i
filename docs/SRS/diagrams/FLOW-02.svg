@@ -13,7 +13,7 @@
           </g>
           <g>
             <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="34px">
-              <text x="25" y="64">Luồng màn hình thiết kế và xem trước</text>
+              <text x="25" y="64" fill="#000000">Luồng màn hình thiết kế và xem trước</text>
             </g>
           </g>
         </g>
@@ -23,7 +23,7 @@
           </g>
           <g>
             <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="end" font-size="23px">
-              <text x="1667" y="58.5">FLOW-02    /    STD-MF-02</text>
+              <text x="1667" y="58.5" fill="#000000">FLOW-02    /    STD-MF-02</text>
             </g>
           </g>
         </g>
@@ -37,7 +37,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
-                <text x="81" y="139.5">UI-01</text>
+                <text x="81" y="139.5" fill="#000000">UI-01</text>
               </g>
             </g>
           </g>
@@ -52,7 +52,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="26px">
-                <text x="163" y="141.5">Chọn biểu mẫu và phiên bản nền</text>
+                <text x="163" y="141.5" fill="#000000">Chọn biểu mẫu và phiên bản nền</text>
               </g>
             </g>
           </g>
@@ -67,7 +67,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
-                <text x="53" y="221">Phân hệ</text>
+                <text x="53" y="221" fill="#000000">Phân hệ</text>
               </g>
             </g>
           </g>
@@ -77,7 +77,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
-                <text x="270" y="221">Liên hệ</text>
+                <text x="270" y="221" fill="#000000">Liên hệ</text>
               </g>
             </g>
             <g data-cell-id="v10">
@@ -92,7 +92,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
-                <text x="53" y="292">Mô hình</text>
+                <text x="53" y="292" fill="#000000">Mô hình</text>
               </g>
             </g>
           </g>
@@ -102,7 +102,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
-                <text x="270" y="292">Liên hệ (res.partner)</text>
+                <text x="270" y="292" fill="#000000">Liên hệ (res.partner)</text>
               </g>
             </g>
             <g data-cell-id="v13">
@@ -117,7 +117,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
-                <text x="53" y="363">Biểu mẫu</text>
+                <text x="53" y="363" fill="#000000">Biểu mẫu</text>
               </g>
             </g>
           </g>
@@ -127,7 +127,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
-                <text x="270" y="363">base.view_partner_form</text>
+                <text x="270" y="363" fill="#000000">base.view_partner_form</text>
               </g>
             </g>
             <g data-cell-id="v16">
@@ -142,7 +142,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
-                <text x="53" y="434">Phiên bản nền</text>
+                <text x="53" y="434" fill="#000000">Phiên bản nền</text>
               </g>
             </g>
           </g>
@@ -152,7 +152,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
-                <text x="270" y="434">V1</text>
+                <text x="270" y="434" fill="#000000">V1</text>
               </g>
             </g>
             <g data-cell-id="v19">
@@ -172,7 +172,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
-                <text x="84" y="531.5">!</text>
+                <text x="84" y="531.5" fill="#000000">!</text>
               </g>
             </g>
           </g>
@@ -182,8 +182,8 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="20px">
-                <text x="116" y="519">Nếu thiếu quyền, hệ thống dừng tại đây và không trả</text>
-                <text x="116" y="543">cấu trúc biểu mẫu. Liên hệ quản trị viên để kiểm tra quyền.</text>
+                <text x="116" y="519" fill="#000000">Nếu thiếu quyền, hệ thống dừng tại đây và không trả</text>
+                <text x="116" y="543" fill="#000000">cấu trúc biểu mẫu. Liên hệ quản trị viên để kiểm tra quyền.</text>
               </g>
             </g>
           </g>
@@ -193,7 +193,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
-                <text x="628" y="625">Thiết kế</text>
+                <text x="628" y="625" fill="#000000">Thiết kế</text>
               </g>
             </g>
           </g>
@@ -208,7 +208,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
-                <text x="991" y="139.5">UI-02</text>
+                <text x="991" y="139.5" fill="#000000">UI-02</text>
               </g>
             </g>
           </g>
@@ -223,7 +223,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="26px">
-                <text x="1073" y="141.5">Chỉnh bố cục và điều kiện hiển thị</text>
+                <text x="1073" y="141.5" fill="#000000">Chỉnh bố cục và điều kiện hiển thị</text>
               </g>
             </g>
           </g>
@@ -238,7 +238,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="21px">
-                <text x="963" y="202">Nhóm trường</text>
+                <text x="963" y="202" fill="#000000">Nhóm trường</text>
               </g>
             </g>
           </g>
@@ -248,7 +248,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
-                <text x="1168" y="203">Liên hệ</text>
+                <text x="1168" y="203" fill="#000000">Liên hệ</text>
               </g>
             </g>
             <g data-cell-id="v31">
@@ -298,7 +298,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
-                <text x="1013" y="258">Vị trí</text>
+                <text x="1013" y="258" fill="#000000">Vị trí</text>
               </g>
             </g>
           </g>
@@ -308,7 +308,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="21px">
-                <text x="1080" y="258">Trường</text>
+                <text x="1080" y="258" fill="#000000">Trường</text>
               </g>
             </g>
           </g>
@@ -318,7 +318,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
-                <text x="1386" y="258">Tab</text>
+                <text x="1386" y="258" fill="#000000">Tab</text>
               </g>
             </g>
           </g>
@@ -328,7 +328,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="21px">
-                <text x="1464" y="258">Widget</text>
+                <text x="1464" y="258" fill="#000000">Widget</text>
               </g>
             </g>
           </g>
@@ -338,7 +338,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
-                <text x="1013" y="299">1</text>
+                <text x="1013" y="299" fill="#000000">1</text>
               </g>
             </g>
           </g>
@@ -348,7 +348,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
-                <text x="1080" y="299">Tên</text>
+                <text x="1080" y="299" fill="#000000">Tên</text>
               </g>
             </g>
           </g>
@@ -358,7 +358,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
-                <text x="1386" y="299">1</text>
+                <text x="1386" y="299" fill="#000000">1</text>
               </g>
             </g>
           </g>
@@ -368,7 +368,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
-                <text x="1464" y="299">Mặc định</text>
+                <text x="1464" y="299" fill="#000000">Mặc định</text>
               </g>
             </g>
           </g>
@@ -383,7 +383,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
-                <text x="1013" y="340">2</text>
+                <text x="1013" y="340" fill="#000000">2</text>
               </g>
             </g>
           </g>
@@ -393,7 +393,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
-                <text x="1080" y="340">Điện thoại</text>
+                <text x="1080" y="340" fill="#000000">Điện thoại</text>
               </g>
             </g>
           </g>
@@ -403,7 +403,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
-                <text x="1386" y="340">2</text>
+                <text x="1386" y="340" fill="#000000">2</text>
               </g>
             </g>
           </g>
@@ -413,7 +413,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
-                <text x="1464" y="340">phone</text>
+                <text x="1464" y="340" fill="#000000">phone</text>
               </g>
             </g>
           </g>
@@ -428,7 +428,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
-                <text x="1013" y="381">3</text>
+                <text x="1013" y="381" fill="#000000">3</text>
               </g>
             </g>
           </g>
@@ -438,7 +438,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
-                <text x="1080" y="381">Email</text>
+                <text x="1080" y="381" fill="#000000">Email</text>
               </g>
             </g>
           </g>
@@ -448,7 +448,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
-                <text x="1386" y="381">3</text>
+                <text x="1386" y="381" fill="#000000">3</text>
               </g>
             </g>
           </g>
@@ -458,7 +458,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
-                <text x="1464" y="381">email</text>
+                <text x="1464" y="381" fill="#000000">email</text>
               </g>
             </g>
           </g>
@@ -473,7 +473,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="21px">
-                <text x="963" y="428.5">Hiện Điện thoại khi</text>
+                <text x="963" y="428.5" fill="#000000">Hiện Điện thoại khi</text>
               </g>
             </g>
           </g>
@@ -483,7 +483,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
-                <text x="978" y="475.5">is_company</text>
+                <text x="978" y="475.5" fill="#000000">is_company</text>
               </g>
             </g>
             <g data-cell-id="v60">
@@ -498,7 +498,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
-                <text x="1256" y="475.5">=</text>
+                <text x="1256" y="475.5" fill="#000000">=</text>
               </g>
             </g>
             <g data-cell-id="v62">
@@ -513,7 +513,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
-                <text x="1396" y="475.5">true (Boolean)</text>
+                <text x="1396" y="475.5" fill="#000000">true (Boolean)</text>
               </g>
             </g>
             <g data-cell-id="v64">
@@ -533,7 +533,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
-                <text x="994" y="542">!</text>
+                <text x="994" y="542" fill="#000000">!</text>
               </g>
             </g>
           </g>
@@ -543,8 +543,8 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="20px">
-                <text x="1026" y="529.5">Sai kiểu dữ liệu. Hãy chọn true thay cho chuỗi “true”.</text>
-                <text x="1026" y="553.5">Hệ thống giữ các phần hợp lệ để sửa ở UI-02.</text>
+                <text x="1026" y="529.5" fill="#000000">Sai kiểu dữ liệu. Hãy chọn true thay cho chuỗi “true”.</text>
+                <text x="1026" y="553.5" fill="#000000">Hệ thống giữ các phần hợp lệ để sửa ở UI-02.</text>
               </g>
             </g>
           </g>
@@ -554,7 +554,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
-                <text x="1531" y="625">Xem trước</text>
+                <text x="1531" y="625" fill="#000000">Xem trước</text>
               </g>
             </g>
           </g>
@@ -569,7 +569,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
-                <text x="991" y="827.5">UI-03</text>
+                <text x="991" y="827.5" fill="#000000">UI-03</text>
               </g>
             </g>
           </g>
@@ -584,7 +584,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="26px">
-                <text x="1073" y="829.5">Xem trước theo vai trò</text>
+                <text x="1073" y="829.5" fill="#000000">Xem trước theo vai trò</text>
               </g>
             </g>
           </g>
@@ -599,7 +599,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="21px">
-                <text x="963" y="889.5">Vai trò mẫu</text>
+                <text x="963" y="889.5" fill="#000000">Vai trò mẫu</text>
               </g>
             </g>
           </g>
@@ -609,7 +609,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="21px">
-                <text x="1299" y="889.5">Bản ghi mẫu</text>
+                <text x="1299" y="889.5" fill="#000000">Bản ghi mẫu</text>
               </g>
             </g>
           </g>
@@ -619,7 +619,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
-                <text x="978" y="937">R2 (hạn chế)</text>
+                <text x="978" y="937" fill="#000000">R2 (hạn chế)</text>
               </g>
             </g>
             <g data-cell-id="v77">
@@ -634,7 +634,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
-                <text x="1314" y="937">M1 (doanh nghiệp)</text>
+                <text x="1314" y="937" fill="#000000">M1 (doanh nghiệp)</text>
               </g>
             </g>
             <g data-cell-id="v79">
@@ -654,7 +654,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
-                <text x="983" y="1006">Bản xem trước</text>
+                <text x="983" y="1006" fill="#000000">Bản xem trước</text>
               </g>
             </g>
           </g>
@@ -669,7 +669,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
-                <text x="983" y="1054.5">Tên</text>
+                <text x="983" y="1054.5" fill="#000000">Tên</text>
               </g>
             </g>
           </g>
@@ -679,7 +679,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
-                <text x="1184" y="1054.5">Công ty Mẫu</text>
+                <text x="1184" y="1054.5" fill="#000000">Công ty Mẫu</text>
               </g>
             </g>
           </g>
@@ -689,7 +689,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
-                <text x="983" y="1094.5">Điện thoại</text>
+                <text x="983" y="1094.5" fill="#000000">Điện thoại</text>
               </g>
             </g>
           </g>
@@ -699,7 +699,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
-                <text x="1184" y="1094.5">000 000 0000</text>
+                <text x="1184" y="1094.5" fill="#000000">000 000 0000</text>
               </g>
             </g>
           </g>
@@ -709,8 +709,8 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
-                <text x="963" y="1147">Khi đổi từ R1 sang R2, xóa kết quả cũ và tải lại dữ liệu M1</text>
-                <text x="963" y="1172">đã lọc tại máy chủ. Bỏ qua phản hồi cũ đến muộn.</text>
+                <text x="963" y="1147" fill="#000000">Khi đổi từ R1 sang R2, xóa kết quả cũ và tải lại dữ liệu M1</text>
+                <text x="963" y="1172" fill="#000000">đã lọc tại máy chủ. Bỏ qua phản hồi cũ đến muộn.</text>
               </g>
             </g>
           </g>
@@ -725,7 +725,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
-                <text x="994" y="1232.5">!</text>
+                <text x="994" y="1232.5" fill="#000000">!</text>
               </g>
             </g>
           </g>
@@ -735,8 +735,8 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="20px">
-                <text x="1026" y="1220">Mẫu riêng có trường bắt buộc bị ẩn và chưa có giá trị.</text>
-                <text x="1026" y="1244">Chặn duyệt. Chọn Sửa bố cục hoặc Tiếp tục để lưu nháp.</text>
+                <text x="1026" y="1220" fill="#000000">Mẫu riêng có trường bắt buộc bị ẩn và chưa có giá trị.</text>
+                <text x="1026" y="1244" fill="#000000">Chặn duyệt. Chọn Sửa bố cục hoặc Tiếp tục để lưu nháp.</text>
               </g>
             </g>
           </g>
@@ -746,7 +746,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
-                <text x="1070" y="1313">Sửa bố cục</text>
+                <text x="1070" y="1313" fill="#000000">Sửa bố cục</text>
               </g>
             </g>
           </g>
@@ -756,7 +756,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
-                <text x="1538" y="1313">Tiếp tục</text>
+                <text x="1538" y="1313" fill="#000000">Tiếp tục</text>
               </g>
             </g>
           </g>
@@ -771,7 +771,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
-                <text x="81" y="827.5">UI-04</text>
+                <text x="81" y="827.5" fill="#000000">UI-04</text>
               </g>
             </g>
           </g>
@@ -786,7 +786,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="26px">
-                <text x="163" y="829.5">Lưu bản nháp kèm mô tả tác động</text>
+                <text x="163" y="829.5" fill="#000000">Lưu bản nháp kèm mô tả tác động</text>
               </g>
             </g>
           </g>
@@ -801,7 +801,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
-                <text x="53" y="894.5">Mô tả tác động (bắt buộc)</text>
+                <text x="53" y="894.5" fill="#000000">Mô tả tác động (bắt buộc)</text>
               </g>
             </g>
           </g>
@@ -811,8 +811,8 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
-                <text x="69" y="962.5">Đưa Tên lên đầu nhóm Liên hệ. Chỉ hiện Điện thoại</text>
-                <text x="69" y="988.5">khi người dùng mở liên hệ doanh nghiệp.</text>
+                <text x="69" y="962.5" fill="#000000">Đưa Tên lên đầu nhóm Liên hệ. Chỉ hiện Điện thoại</text>
+                <text x="69" y="988.5" fill="#000000">khi người dùng mở liên hệ doanh nghiệp.</text>
               </g>
             </g>
           </g>
@@ -822,8 +822,8 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
-                <text x="53" y="1056">Lưu cấu hình đang chỉnh và mô tả tác động. Dữ liệu mẫu và</text>
-                <text x="53" y="1081">kết quả đã lọc theo vai trò chỉ dùng để xem trước.</text>
+                <text x="53" y="1056" fill="#000000">Lưu cấu hình đang chỉnh và mô tả tác động. Dữ liệu mẫu và</text>
+                <text x="53" y="1081" fill="#000000">kết quả đã lọc theo vai trò chỉ dùng để xem trước.</text>
               </g>
             </g>
           </g>
@@ -838,7 +838,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
-                <text x="53" y="1143">Ví dụ sau khi lưu</text>
+                <text x="53" y="1143" fill="#000000">Ví dụ sau khi lưu</text>
               </g>
             </g>
           </g>
@@ -848,7 +848,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
-                <text x="53" y="1180.5">Nháp số 24, phiên bản 1. Giữ cảnh báo chặn duyệt nếu có.</text>
+                <text x="53" y="1180.5" fill="#000000">Nháp số 24, phiên bản 1. Giữ cảnh báo chặn duyệt nếu có.</text>
               </g>
             </g>
           </g>
@@ -863,7 +863,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
-                <text x="84" y="1238.5">!</text>
+                <text x="84" y="1238.5" fill="#000000">!</text>
               </g>
             </g>
           </g>
@@ -873,8 +873,8 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="20px">
-                <text x="116" y="1226">Nếu phiên bản nền hoặc nháp đã đổi, hệ thống không ghi đè.</text>
-                <text x="116" y="1250">Giữ bản đang sửa và tải lại phiên bản mới để đối chiếu.</text>
+                <text x="116" y="1226" fill="#000000">Nếu phiên bản nền hoặc nháp đã đổi, hệ thống không ghi đè.</text>
+                <text x="116" y="1250" fill="#000000">Giữ bản đang sửa và tải lại phiên bản mới để đối chiếu.</text>
               </g>
             </g>
           </g>
@@ -884,7 +884,7 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
-                <text x="606" y="1313">Lưu bản nháp</text>
+                <text x="606" y="1313" fill="#000000">Lưu bản nháp</text>
               </g>
             </g>
           </g>
@@ -901,7 +901,7 @@
           </g>
           <g>
             <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
-              <text x="846" y="588">Thiết kế</text>
+              <text x="846" y="588" fill="#000000">Thiết kế</text>
             </g>
           </g>
         </g>
@@ -917,7 +917,7 @@
           </g>
           <g>
             <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="end" font-size="22px">
-              <text x="1515" y="735">Xem trước</text>
+              <text x="1515" y="735" fill="#000000">Xem trước</text>
             </g>
           </g>
         </g>
@@ -933,7 +933,7 @@
           </g>
           <g>
             <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
-              <text x="1083" y="735">Sửa bố cục</text>
+              <text x="1083" y="735" fill="#000000">Sửa bố cục</text>
             </g>
           </g>
         </g>
@@ -949,8 +949,8 @@
           </g>
           <g>
             <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
-              <text x="846" y="877">Đổi vai trò</text>
-              <text x="846" y="902">hoặc mẫu</text>
+              <text x="846" y="877" fill="#000000">Đổi vai trò</text>
+              <text x="846" y="902" fill="#000000">hoặc mẫu</text>
             </g>
           </g>
         </g>
@@ -960,7 +960,7 @@
           </g>
           <g>
             <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
-              <text x="846" y="1079.5">Tải lại</text>
+              <text x="846" y="1079.5" fill="#000000">Tải lại</text>
             </g>
           </g>
         </g>
@@ -976,7 +976,7 @@
           </g>
           <g>
             <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
-              <text x="846" y="1276">Tiếp tục</text>
+              <text x="846" y="1276" fill="#000000">Tiếp tục</text>
             </g>
           </g>
         </g>
@@ -986,7 +986,7 @@
           </g>
           <g>
             <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
-              <text x="846" y="1398">Khung nét đứt minh họa các ngoại lệ riêng. Xem trước và lưu nháp đều giữ nguyên biểu mẫu đang dùng.</text>
+              <text x="846" y="1398" fill="#000000">Khung nét đứt minh họa các ngoại lệ riêng. Xem trước và lưu nháp đều giữ nguyên biểu mẫu đang dùng.</text>
             </g>
           </g>
         </g>

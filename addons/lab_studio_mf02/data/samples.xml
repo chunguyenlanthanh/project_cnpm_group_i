@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="partner_m1" model="res.partner">
+        <field name="name">Công ty Mẫu</field>
+        <field name="ref">STUDIO-M1</field>
+        <field name="company_id" ref="base.main_company"/>
+        <field name="is_company" eval="True"/>
+        <field name="phone">000 000 0000</field>
+        <field name="email">demo@example.invalid</field>
+    </record>
+    <record id="partner_m2" model="res.partner">
+        <field name="name">Cá nhân Mẫu</field>
+        <field name="ref">STUDIO-M2</field>
+        <field name="company_id" ref="base.main_company"/>
+        <field name="is_company" eval="False"/>
+        <field name="phone">000 000 0001</field>
+        <field name="email">personal@example.invalid</field>
+    </record>
+</odoo>

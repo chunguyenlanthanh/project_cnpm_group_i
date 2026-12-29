@@ -1,14 +1,14 @@
-# Odoo 19 Community – Studio Form Layout & Preview
+# Studio trên Odoo 19 Community
 
 ## Giới thiệu
 
-Đề tài **Studio**:
+Phạm vi học phần gồm **5 luồng nghiệp vụ chính và 2 luồng AI**. Xem [danh sách bảy luồng](docs/README.md) để đối chiếu mã yêu cầu và chức năng.
 
-> **STD-MF-02 – Thiết kế bố cục biểu mẫu và xem trước**
+> **Trọng tâm Sprint 3 · STD-MF-02 – Thiết kế bố cục biểu mẫu và xem trước**
 
 Mục tiêu là nghiên cứu cách người thiết kế sắp xếp trường trên biểu mẫu, cấu hình điều kiện hiển thị và xem trước bản nháp theo vai trò người dùng. Đây là đề tài học phần, không phải bản thay thế cho Odoo Studio thương mại.
 
-## Mục tiêu
+## Mục tiêu của STD-MF-02
 
 - Sắp xếp trường và nhóm trường trên biểu mẫu.
 - Thiết lập thứ tự hiển thị và thứ tự nhập liệu.
@@ -18,7 +18,7 @@ Mục tiêu là nghiên cứu cách người thiết kế sắp xếp trường 
 - Lưu bản thiết kế ở dạng nháp kèm mô tả tác động.
 - Kiểm tra quyền truy cập và các lỗi cấu hình trước khi chuyển sang bước duyệt.
 
-## Phạm vi chức năng
+## Các bước của STD-MF-02
 
 Luồng **STD-MF-02** dự kiến gồm năm bước:
 
@@ -81,4 +81,4 @@ Các đối tượng Odoo dự kiến cần khảo sát gồm `ir.model`, `ir.mo
 ├── compose.yaml             # Cấu hình Docker Compose
 ├── LICENSE
 └── README.md
-
+```

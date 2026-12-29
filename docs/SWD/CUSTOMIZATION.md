@@ -17,4 +17,4 @@
 
 - Phần thiết kế hiện có gồm tài liệu này, [hợp đồng xử lý](API-Contract.md), [bảng kiểm thử](../testing/README.md) và [hướng dẫn Docker](Runbook.md). Các tệp còn ở bước thiết kế.
 - Trước khi thử cài add-on, kiểm tra manifest, các tệp khởi tạo, thứ tự nhóm quyền → ACL → quy tắc bản ghi → view, danh sách dữ liệu giả và ca cài đặt/nâng cấp. Ghi lại quyền của tài khoản thường khi kiểm thử.
-- `AI_REQUIREMENTS_STANDARD.md` mục 8 quy định hồ sơ cho toàn phân hệ gồm hai nhiệm vụ AI. Nhóm cần chốt G0-1 với giảng viên. Nếu thực hiện toàn phân hệ, phải lập thẻ mô hình cho hai nhiệm vụ, quy trình thực nghiệm, mô tả và danh mục dữ liệu, mã huấn luyện/đánh giá/phục vụ, danh mục sản phẩm kèm giá trị kiểm tra và báo cáo đánh giá. Các đầu ra đó chưa nằm trong hồ sơ STD-MF-02 này.
+- [Phạm vi đã xác nhận](../meetings/README.md) bao gồm STD-MF-06 và STD-MF-07. Theo mục 8 của `AI_REQUIREMENTS_STANDARD.md`, nhóm cần lập thẻ mô hình cho hai nhiệm vụ, quy trình thực nghiệm, mô tả và danh mục dữ liệu, mã huấn luyện/đánh giá/phục vụ, danh mục sản phẩm kèm giá trị kiểm tra và báo cáo đánh giá. Các đầu ra đó chưa nằm trong hồ sơ STD-MF-02 này.

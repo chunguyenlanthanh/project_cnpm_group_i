@@ -1,6 +1,6 @@
 # Báo cáo cá nhân · Sprint 3
 
-Mỗi thành viên bổ sung phần việc thật vào tệp của mình trước khi gửi Pull Request. Các tệp dưới đây chỉ là mẫu theo phân công.
+Mỗi thành viên bổ sung phần việc thật vào tệp của mình trước khi gửi Pull Request. Các tệp chưa điền vẫn là mẫu theo phân công. Báo cáo NIC-12 của Thái đã có kết quả rà soát ngày 29/12/2026.
 
 | Thành viên | Mẫu | Điểm cần giải thích khi báo cáo |
 |---|---|---|

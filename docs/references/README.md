@@ -13,7 +13,7 @@ Tài liệu môn học `Odoo/Odoo/Studio/REQUIREMENTS.md`, mục 3, 5, 6 và 12,
 | STD-MF-02, nhánh ngoại lệ | Nếu một trường bắt buộc bị ẩn và chưa có giá trị, hệ thống cảnh báo và chặn duyệt. Việc duyệt và công bố thuộc STD-MF-04. |
 | STD-RQ-CORE-02 | Kiểm tra kiểu của trường dùng trong điều kiện, từ chối mã tùy ý và phát hiện tham chiếu tới trường đã bị xóa trước khi công bố. |
 
-Mục 1 và 13 của đề bài cho toàn phân hệ còn nêu năm luồng nghiệp vụ và hai luồng AI. Nhóm cần xác nhận với giảng viên phạm vi nghiệm thu cuối kỳ nếu chỉ thực hiện STD-MF-02. Ghi lại quyết định trong [biên bản họp](../meetings/).
+Giảng viên đã xác nhận [phạm vi toàn dự án](../README.md) gồm năm luồng nghiệp vụ và hai luồng AI theo mục 1, 6 và 13 của đề bài. Bảng trên đối chiếu riêng STD-MF-02 cho Sprint 3.
 
 ## 2. Các mục tham khảo từ PDCMS
 

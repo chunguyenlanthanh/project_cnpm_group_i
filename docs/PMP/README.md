@@ -20,14 +20,14 @@
 
 | Dấu hiệu | Người xử lý | Việc làm tiếp theo |
 |---|---|---|
-| Phạm vi cuối kỳ chưa rõ | Thái | Lấy xác nhận của giảng viên về một luồng hoặc toàn phân hệ và ghi vào biên bản. |
+| Kế hoạch mới có thiết kế chi tiết cho STD-MF-02 | Thái | Đối chiếu [bảy luồng đã xác nhận](../README.md) khi lập kế hoạch các sprint tiếp theo. Chuẩn bị sớm dữ liệu cho hai luồng AI. |
 | Hai sơ đồ mô tả khác nhau về trường bị ẩn | Tuấn, Thanh | Tách trường ẩn do điều kiện khỏi trường ngoài quyền. Đối chiếu TC-09 và TC-12. |
 | Thiết kế lưu trùng hoặc ghi đè bản mới | Trung, Thịnh | Kiểm tra TC-15, TC-16 và chốt cách lưu lịch sử trước khi làm chức năng ghi. |
 | Add-on đặt ngoài thư mục đang gắn vào Docker | Thái | Chốt đường dẫn, kiểm tra trên một bản thử riêng. |
 
 ## Tiêu chí kết thúc phần thiết kế
 
-- [ ] Nguồn và ảnh của chín sơ đồ khớp nhau. Từng thành viên giải thích được phần mình sửa.
+- [ ] Ảnh của từng sơ đồ trong [danh mục](../So-do.html) khớp với tệp nguồn. Từng thành viên giải thích được phần mình sửa.
 - [ ] Năm thao tác, bốn màn hình và tên dữ liệu nhất quán với [bảng truy vết](../SRS/Traceability.md).
 - [ ] Có phương án lọc quyền phía máy chủ, cảnh báo chặn duyệt, xử lý phiên bản và chống trùng.
 - [ ] Đã ghi lại các quyết định G0, người phụ trách và phần việc có thể bắt đầu code trong [biên bản](../meetings/README.md).

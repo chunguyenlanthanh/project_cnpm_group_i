@@ -4,6 +4,8 @@
 
 ## Chuẩn bị
 
+Có thể dùng [hướng dẫn Studio Lab](../../addons/lab_studio_mf02/README.md) để đối chiếu nhanh M1, M2, R1 và R2 trên Odoo cục bộ. Kết quả của bản thử chỉ dùng để kiểm tra môi trường, chưa tính vào 18 ca bên dưới.
+
 Dùng [hai liên hệ giả M1, M2](../SRS/STD-MF-02.md), vai trò R1 và R2, một tài khoản có quyền thiết kế và một tài khoản thường bị giới hạn. Không dùng tài khoản quản trị để chứng minh phân quyền. Chụp trạng thái biểu mẫu nền, dữ liệu mẫu và số bản nháp trước mỗi ca có thao tác ghi. Mỗi ca bắt đầu từ cấu hình hợp lệ, trừ thay đổi nêu tại dòng đó.
 
 | Mã | Thao tác | Kết quả mong đợi |

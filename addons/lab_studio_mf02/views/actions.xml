@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_preview" model="ir.actions.client">
+        <field name="name">Xem trước biểu mẫu Liên hệ</field>
+        <field name="tag">lab_studio_mf02.preview</field>
+        <field name="path">studio-mf02-lab</field>
+    </record>
+    <menuitem id="menu_studio_lab" name="Studio Lab" sequence="18"
+              groups="lab_studio_mf02.group_preview,base.group_system"/>
+    <menuitem id="menu_preview" parent="menu_studio_lab" name="Xem trước Liên hệ"
+              action="action_preview" sequence="10" groups="lab_studio_mf02.group_preview,base.group_system"/>
+</odoo>

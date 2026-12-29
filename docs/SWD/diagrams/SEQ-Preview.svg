@@ -72,7 +72,6 @@
       <polygon points="504,239 516,245 504,251" fill="#000000" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
     </g>
     <g id="n25">
-      <rect x="186" y="193" width="324" height="47" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
       <text x="348.0" y="211.74" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">1. Chọn R1 hoặc R2</text>
       <text x="348.0" y="232.48" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">và liên hệ mẫu</text>
     </g>
@@ -81,7 +80,6 @@
       <polygon points="869,315 881,321 869,327" fill="#000000" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
     </g>
     <g id="n27">
-      <rect x="534" y="269" width="341" height="47" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
       <text x="704.5" y="287.74" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">2. preview() với bố cục, vai trò</text>
       <text x="704.5" y="308.48" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">và mã mẫu res.partner</text>
     </g>
@@ -90,7 +88,6 @@
       <polygon points="1246,389 1258,395 1246,401" fill="#000000" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
     </g>
     <g id="n29">
-      <rect x="899" y="343" width="353" height="47" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
       <text x="1075.5" y="361.74" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">3. Kiểm tra quyền thiết kế,</text>
       <text x="1075.5" y="382.48" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">công ty và biểu mẫu được phép</text>
     </g>
@@ -99,7 +96,6 @@
       <polyline points="905,444 893,450 905,456" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
     </g>
     <g id="n31">
-      <rect x="899" y="420" width="353" height="25" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
       <text x="1075.5" y="438.11" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">4. Trả phạm vi truy cập thực tế</text>
     </g>
     <g id="n33">
@@ -110,17 +106,15 @@
       <text x="87.0" y="500.61" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">break</text>
     </g>
     <g id="n35">
-      <rect x="130" y="479" width="1276" height="32" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
-    </g>
+      </g>
     <g id="n36">
-      <text x="148" y="500.61" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">[Không đủ quyền]</text>
+      <text x="200.0" y="500.95" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">[Không đủ quyền]</text>
     </g>
     <g id="a37">
       <polyline points="881,570 528,570" stroke="#000000" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="8 6" />
       <polyline points="540,564 528,570 540,576" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
     </g>
     <g id="n38">
-      <rect x="534" y="540" width="341" height="25" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
       <text x="704.5" y="558.11" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">Từ chối, không trả dữ liệu mẫu</text>
     </g>
     <g id="a39">
@@ -128,7 +122,6 @@
       <polyline points="192,564 180,570 192,576" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
     </g>
     <g id="n40">
-      <rect x="186" y="540" width="324" height="25" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
       <text x="348.0" y="558.11" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">Thông báo thiếu quyền</text>
     </g>
     <g id="a41">
@@ -136,7 +129,6 @@
       <polygon points="1246,664 1258,670 1246,676" fill="#000000" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
     </g>
     <g id="n42">
-      <rect x="899" y="618" width="353" height="47" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
       <text x="1075.5" y="636.74" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">5. Đối chiếu ir.ui.view, trường,</text>
       <text x="1075.5" y="657.48" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">kiểu dữ liệu và widget cho phép</text>
     </g>
@@ -145,7 +137,6 @@
       <polyline points="905,734 893,740 905,746" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
     </g>
     <g id="n44">
-      <rect x="899" y="688" width="353" height="47" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
       <text x="1075.5" y="706.74" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">6. Trả lược đồ và quyền trên trường</text>
       <text x="1075.5" y="727.48" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">của người gọi và vai trò mẫu</text>
     </g>
@@ -161,17 +152,16 @@
       <text x="87.0" y="793.61" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">break</text>
     </g>
     <g id="n48">
-      <rect x="130" y="772" width="1276" height="32" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
-    </g>
+      </g>
     <g id="n49">
-      <text x="148" y="793.61" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">[Trường, kiểu, widget hoặc điều kiện không hợp lệ]</text>
+      <text x="200.0" y="793.0" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">[Trường, kiểu, widget hoặc điều kiện</text>
+      <text x="200.0" y="815.1" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">không hợp lệ]</text>
     </g>
     <g id="a50">
       <polyline points="881,868 528,868" stroke="#000000" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="8 6" />
       <polyline points="540,862 528,868 540,874" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
     </g>
     <g id="n51">
-      <rect x="534" y="838" width="341" height="25" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
       <text x="704.5" y="856.11" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">Báo lỗi cấu hình, dừng xem trước</text>
     </g>
     <g id="a52">
@@ -179,7 +169,6 @@
       <polyline points="192,862 180,868 192,874" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
     </g>
     <g id="n53">
-      <rect x="186" y="838" width="324" height="25" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
       <text x="348.0" y="856.11" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">Quay lại UI-02 để sửa</text>
     </g>
     <g id="n54">
@@ -194,18 +183,17 @@
       <text x="87.0" y="1032.61" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">opt</text>
     </g>
     <g id="n57">
-      <rect x="130" y="1011" width="1276" height="32" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
-    </g>
+      </g>
     <g id="n58">
-      <text x="148" y="1032.61" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">[Một trường bắt buộc bị ẩn và chưa có giá trị hợp lệ]</text>
+      <text x="200.0" y="1032.0" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">[Một trường bắt buộc bị ẩn và chưa</text>
+      <text x="200.0" y="1054.1" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">có giá trị hợp lệ]</text>
     </g>
     <g id="a59">
       <polyline points="893,1083 961,1083 961,1135 893,1135" stroke="#000000" fill="none" stroke-width="1.4" stroke-linejoin="round" />
       <polygon points="905,1129 893,1135 905,1141" fill="#000000" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
     </g>
     <g id="n60">
-      <rect x="978" y="1065" width="394" height="90" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
-      <text x="1175.0" y="1115.61" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">8. Cảnh báo chặn duyệt.</text>
+      <text x="1115.0" y="1115.61" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">8. Cảnh báo chặn duyệt.</text>
     </g>
     <g id="n62">
       <rect x="43" y="1200" width="1364" height="252" rx="0" fill="none" stroke="#000000" stroke-width="1.4" />
@@ -215,17 +203,16 @@
       <text x="87.0" y="1222.61" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">alt</text>
     </g>
     <g id="n64">
-      <rect x="130" y="1201" width="1276" height="32" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
-    </g>
+      </g>
     <g id="n65">
-      <text x="148" y="1222.61" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">[R1 và người gọi đều có quyền xem ba trường]</text>
+      <text x="200.0" y="1222.0" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">[R1 và người gọi đều có quyền xem</text>
+      <text x="200.0" y="1244.1" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">ba trường]</text>
     </g>
     <g id="a66">
       <polyline points="881,1298 528,1298" stroke="#000000" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="8 6" />
       <polyline points="540,1292 528,1298 540,1304" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
     </g>
     <g id="n67">
-      <rect x="534" y="1268" width="341" height="25" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
       <text x="704.5" y="1286.11" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">9a. Trả Tên, Điện thoại và Email</text>
     </g>
     <g id="a68">
@@ -233,27 +220,24 @@
       <polyline points="192,1292 180,1298 192,1304" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
     </g>
     <g id="n69">
-      <rect x="186" y="1268" width="324" height="25" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
       <text x="348.0" y="1286.11" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">Hiện ba trường của liên hệ mẫu</text>
     </g>
     <g id="a70">
       <polyline points="43,1323 1407,1323" stroke="#000000" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="8 6" />
     </g>
     <g id="n71">
-      <rect x="44" y="1324" width="86" height="32" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
-    </g>
+      </g>
     <g id="n72">
-      <rect x="130" y="1324" width="1276" height="32" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
-    </g>
+      </g>
     <g id="n73">
-      <text x="148" y="1345.61" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">[R2 hoặc người gọi không được xem Email]</text>
+      <text x="200.0" y="1345.0" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">[R2 hoặc người gọi không được xem</text>
+      <text x="200.0" y="1367.1" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">Email]</text>
     </g>
     <g id="a74">
       <polyline points="881,1424 528,1424" stroke="#000000" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="8 6" />
       <polyline points="540,1418 528,1424 540,1430" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
     </g>
     <g id="n75">
-      <rect x="534" y="1394" width="341" height="25" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
       <text x="704.5" y="1412.11" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">9b. Chỉ trả Tên và Điện thoại</text>
     </g>
     <g id="a76">
@@ -261,7 +245,6 @@
       <polyline points="192,1418 180,1424 192,1430" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
     </g>
     <g id="n77">
-      <rect x="186" y="1394" width="324" height="25" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
       <text x="348.0" y="1412.11" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">Hiện hai trường được phép</text>
     </g>
   </g>

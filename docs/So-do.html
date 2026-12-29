@@ -73,7 +73,7 @@ code{color:#000;font-size:.96em}
   <aside>
     <h2>Danh mục sơ đồ</h2>
     <nav id="index" aria-label="Chọn sơ đồ"></nav>
-    <p class="hint">Mở tệp <strong>.drawio</strong> trong diagrams.net để chỉnh sửa. Xuất lại ảnh SVG cùng tên để cập nhật bản xem ở đây.</p>
+    <p class="hint">Mở tệp <strong>.xml</strong> của BFD hoặc <strong>.drawio</strong> của các sơ đồ khác trong diagrams.net để chỉnh sửa. Xuất lại ảnh SVG cùng tên để cập nhật bản xem ở đây.</p>
   </aside>
   <main>
     <div class="picker"><label for="picker">Sơ đồ</label><select id="picker"></select></div>
@@ -81,6 +81,7 @@ code{color:#000;font-size:.96em}
       <div aria-live="polite" aria-atomic="true"><p class="meta" id="meta"></p><h2 id="name"></h2></div>
       <div class="filelinks">
         <a id="vector" target="_blank" rel="noopener">Mở SVG ↗</a>
+        <a id="png" download style="display:none">Tải ảnh PNG ↓</a>
         <a id="source" class="source" download>Tải bản .drawio ↓</a>
       </div>
     </div>
@@ -113,8 +114,11 @@ code{color:#000;font-size:.96em}
 <script>
 'use strict';
 const diagrams = [
+  ['SRS','BFD-02','Phân rã chức năng (BFD)','STD-MF-02','',
+   'Đọc từ ô trên cùng xuống từng nhánh. Năm nhóm chức năng tương ứng với UC-01 đến UC-05. Mỗi ô nhỏ mô tả một chức năng con của nhóm phía trên.',
+   'Ví dụ, nhánh 3 đặt điều kiện hiện Điện thoại cho doanh nghiệp. Nhánh 4 kiểm tra dữ liệu mà từng vai trò được xem. Nhánh 5 lưu bản nháp và giữ nguyên biểu mẫu đang dùng.'],
   ['SRS','CTX-02','Ngữ cảnh hệ thống','Thái','NIC-12',
-   'Người thiết kế gửi cấu hình và nhận lại bản xem trước. Sơ đồ ngữ cảnh xác định dữ liệu nào đi vào và ra khỏi chức năng STD-MF-02.',
+   'Bảy luồng D01–D07 thể hiện cấu hình, quyền, dữ liệu nền, kết quả xem trước và phần chuyển giao dự kiến. Kho nháp nằm trong ranh giới STD-MF-02.',
    'Ranh giới có dừng ở bản nháp và tách biệt bước duyệt, công bố của STD-MF-04 không?'],
   ['SRS','UC-02','Ca sử dụng','Tuấn','NIC-8',
    'Năm ca sử dụng mô tả những việc người thiết kế được phép làm, từ chọn biểu mẫu và phiên bản nền đến lưu nháp kèm mô tả tác động.',
@@ -126,7 +130,7 @@ const diagrams = [
    'Bốn màn hình minh họa cách chọn biểu mẫu liên hệ, sắp xếp trường, xem với vai trò R2 và lưu nháp. Từ màn hình xem trước có thể quay lại sửa.',
    'Đối chiếu cùng một liên hệ doanh nghiệp. R1 thấy Tên, Điện thoại và Email. R2 chỉ thấy Tên và Điện thoại.'],
   ['SWD','PKG-02','Kiến trúc và các gói','Thái','NIC-12',
-   'Sơ đồ phân chia trách nhiệm giữa giao diện thiết kế, phần xử lý trên máy chủ và các thành phần Odoo mà tiện ích dự kiến sử dụng.',
+   'Sơ đồ phân chia giao diện, điểm gọi nghiệp vụ, schema, kiểm tra cấu hình, xem trước, dữ liệu nháp và phân quyền. Mũi tên đi từ gói sử dụng đến gói được sử dụng.',
    'Ở đâu hệ thống kiểm tra quyền và điều kiện hiển thị trước khi trả dữ liệu cho giao diện?'],
   ['SWD','CLASS-02','Sơ đồ lớp','Trung','NIC-10',
    'LayoutDraft chứa các thành phần LayoutItem. Mỗi thành phần có thể có một VisibilityRule. PreviewService kiểm tra cấu hình và tạo bản xem trước.',
@@ -178,11 +182,16 @@ function show() {
   const file=folder+'/diagrams/'+key;
   document.title=name+' • STD-MF-02'; select.value=key;
   links.forEach((a,i)=>{if(i===current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
-  el('meta').textContent=[key,person,ticket].join('   /   ');
+  el('meta').textContent=[key,person,ticket].filter(Boolean).join('   /   ');
   el('name').textContent=name; el('desc').textContent=description; el('review').textContent=review;
   el('counter').textContent=pad(current+1)+' / '+pad(diagrams.length);
   el('prev').disabled=current===0; el('next').disabled=current===diagrams.length-1;
-  el('source').href=file+'.drawio'; el('source').download=key+'.drawio'; el('vector').href=file+'.svg';
+  const bfd=key==='BFD-02', ext=bfd?'.xml':'.drawio';
+  el('source').href=file+ext; el('source').download=key+ext; el('vector').href=file+'.svg';
+  el('source').textContent=bfd?'Tải XML cho draw.io ↓':'Tải bản .drawio ↓';
+  el('png').style.display=bfd?'inline-flex':'none';
+  if(bfd){el('png').href=file+'.png'; el('png').download=key+'.png'}
+  else{el('png').removeAttribute('href')}
   stage.scrollTop=stage.scrollLeft=0; fit=true; pic.style.width='100%'; pic.hidden=false;
   el('err').hidden=true; el('pct').textContent='…'; pic.alt=name+' · '+key+'. '+description;
   pic.onload=()=>{resize(1);stage.scrollTop=stage.scrollLeft=0;};

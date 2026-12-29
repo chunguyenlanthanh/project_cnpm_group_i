@@ -5,52 +5,52 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="n2" value="Sơ đồ ca sử dụng" style="text;resizable=1;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=24;fontStyle=1;fontColor=#000000;strokeColor=none;fillColor=none;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" vertex="1" parent="1">
+        <mxCell id="n2" value="Sơ đồ ca sử dụng" style="text;resizable=1;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=24;fontStyle=1;fontColor=#000000;strokeColor=none;fillColor=none;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;labelBackgroundColor=none;labelBorderColor=none;" vertex="1" parent="1">
           <mxGeometry x="20" y="12" width="1090" height="45" as="geometry" />
         </mxCell>
         <mxCell id="system" value="" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" vertex="1" parent="1">
           <mxGeometry x="317" y="74.0" width="771" height="655" as="geometry" />
         </mxCell>
-        <mxCell id="n4" value="Thiết kế bố cục và xem trước" style="text;resizable=1;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=21;fontStyle=1;fontColor=#000000;strokeColor=none;fillColor=none;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" vertex="1" parent="1">
+        <mxCell id="n4" value="Thiết kế bố cục và xem trước" style="text;resizable=1;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=21;fontStyle=1;fontColor=#000000;strokeColor=none;fillColor=none;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;labelBackgroundColor=none;labelBorderColor=none;" vertex="1" parent="1">
           <mxGeometry x="340" y="86.0" width="725" height="40" as="geometry" />
         </mxCell>
         <mxCell id="designer" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" vertex="1" parent="1">
           <mxGeometry x="114" y="312.0" width="76" height="115" as="geometry" />
         </mxCell>
-        <mxCell id="n5" value="Người thiết kế" style="text;resizable=1;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=22;fontStyle=0;fontColor=#000000;strokeColor=none;fillColor=none;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" vertex="1" parent="1">
+        <mxCell id="n5" value="Người thiết kế" style="text;resizable=1;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=22;fontStyle=0;fontColor=#000000;strokeColor=none;fillColor=none;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;labelBackgroundColor=none;labelBorderColor=none;" vertex="1" parent="1">
           <mxGeometry x="22" y="442.0" width="260" height="36" as="geometry" />
         </mxCell>
-        <mxCell id="n6" value="Có quyền cấu hình&#10;biểu mẫu đã chọn" style="text;resizable=1;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;strokeColor=none;fillColor=none;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" vertex="1" parent="1">
+        <mxCell id="n6" value="Có quyền cấu hình&#10;biểu mẫu đã chọn" style="text;resizable=1;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;strokeColor=none;fillColor=none;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;labelBackgroundColor=none;labelBorderColor=none;" vertex="1" parent="1">
           <mxGeometry x="22" y="482.0" width="260" height="56" as="geometry" />
         </mxCell>
-        <mxCell id="UC-01" value="UC-01&#10;Chọn biểu mẫu và phiên bản nền" style="ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" vertex="1" parent="1">
+        <mxCell id="UC-01" value="UC-01&#10;Chọn biểu mẫu và phiên bản nền" style="ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;labelBackgroundColor=none;labelBorderColor=none;" vertex="1" parent="1">
           <mxGeometry x="420" y="137.0" width="568" height="96" as="geometry" />
         </mxCell>
-        <mxCell id="n7" style="edgeStyle=none;rounded=0;html=0;exitX=1;exitY=0.46;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1.4;strokeColor=#000000;startArrow=none;endArrow=none;endFill=1;endSize=6;" parent="1" edge="1" source="designer" target="UC-01">
+        <mxCell id="n7" style="edgeStyle=none;rounded=0;html=0;exitX=1;exitY=0.46;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1.4;strokeColor=#000000;startArrow=none;endArrow=none;endFill=1;endSize=6;fontColor=#000000;labelBackgroundColor=none;labelBorderColor=none;" parent="1" edge="1" source="designer" target="UC-01">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UC-02" value="UC-02&#10;Sắp xếp trường, nhóm, widget và thứ tự nhập" style="ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" vertex="1" parent="1">
+        <mxCell id="UC-02" value="UC-02&#10;Sắp xếp trường, nhóm, widget và thứ tự nhập" style="ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;labelBackgroundColor=none;labelBorderColor=none;" vertex="1" parent="1">
           <mxGeometry x="420" y="254.0" width="568" height="96" as="geometry" />
         </mxCell>
-        <mxCell id="n8" style="edgeStyle=none;rounded=0;html=0;exitX=1;exitY=0.46;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1.4;strokeColor=#000000;startArrow=none;endArrow=none;endFill=1;endSize=6;" parent="1" edge="1" source="designer" target="UC-02">
+        <mxCell id="n8" style="edgeStyle=none;rounded=0;html=0;exitX=1;exitY=0.46;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1.4;strokeColor=#000000;startArrow=none;endArrow=none;endFill=1;endSize=6;fontColor=#000000;labelBackgroundColor=none;labelBorderColor=none;" parent="1" edge="1" source="designer" target="UC-02">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UC-03" value="UC-03&#10;Cấu hình điều kiện hiển thị" style="ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" vertex="1" parent="1">
+        <mxCell id="UC-03" value="UC-03&#10;Cấu hình điều kiện hiển thị" style="ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;labelBackgroundColor=none;labelBorderColor=none;" vertex="1" parent="1">
           <mxGeometry x="420" y="371.0" width="568" height="96" as="geometry" />
         </mxCell>
-        <mxCell id="n9" style="edgeStyle=none;rounded=0;html=0;exitX=1;exitY=0.46;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1.4;strokeColor=#000000;startArrow=none;endArrow=none;endFill=1;endSize=6;" parent="1" edge="1" source="designer" target="UC-03">
+        <mxCell id="n9" style="edgeStyle=none;rounded=0;html=0;exitX=1;exitY=0.46;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1.4;strokeColor=#000000;startArrow=none;endArrow=none;endFill=1;endSize=6;fontColor=#000000;labelBackgroundColor=none;labelBorderColor=none;" parent="1" edge="1" source="designer" target="UC-03">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UC-04" value="UC-04&#10;Xem trước theo vai trò với bản ghi mẫu" style="ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" vertex="1" parent="1">
+        <mxCell id="UC-04" value="UC-04&#10;Xem trước theo vai trò với bản ghi mẫu" style="ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;labelBackgroundColor=none;labelBorderColor=none;" vertex="1" parent="1">
           <mxGeometry x="420" y="488.0" width="568" height="96" as="geometry" />
         </mxCell>
-        <mxCell id="n10" style="edgeStyle=none;rounded=0;html=0;exitX=1;exitY=0.46;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1.4;strokeColor=#000000;startArrow=none;endArrow=none;endFill=1;endSize=6;" parent="1" edge="1" source="designer" target="UC-04">
+        <mxCell id="n10" style="edgeStyle=none;rounded=0;html=0;exitX=1;exitY=0.46;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1.4;strokeColor=#000000;startArrow=none;endArrow=none;endFill=1;endSize=6;fontColor=#000000;labelBackgroundColor=none;labelBorderColor=none;" parent="1" edge="1" source="designer" target="UC-04">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UC-05" value="UC-05&#10;Lưu bản nháp kèm mô tả tác động" style="ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" vertex="1" parent="1">
+        <mxCell id="UC-05" value="UC-05&#10;Lưu bản nháp kèm mô tả tác động" style="ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.4;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;labelBackgroundColor=none;labelBorderColor=none;" vertex="1" parent="1">
           <mxGeometry x="420" y="605.0" width="568" height="96" as="geometry" />
         </mxCell>
-        <mxCell id="n11" style="edgeStyle=none;rounded=0;html=0;exitX=1;exitY=0.46;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1.4;strokeColor=#000000;startArrow=none;endArrow=none;endFill=1;endSize=6;" parent="1" edge="1" source="designer" target="UC-05">
+        <mxCell id="n11" style="edgeStyle=none;rounded=0;html=0;exitX=1;exitY=0.46;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1.4;strokeColor=#000000;startArrow=none;endArrow=none;endFill=1;endSize=6;fontColor=#000000;labelBackgroundColor=none;labelBorderColor=none;" parent="1" edge="1" source="designer" target="UC-05">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>

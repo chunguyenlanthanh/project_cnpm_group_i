@@ -119,6 +119,25 @@ Sau đó bật **Require approvals** với một lượt duyệt, **Require revi
 
 **Lưu ý với PR do chính Thái mở.** GitHub không cho tác giả tự phê duyệt PR. Nếu Thái là người duyệt duy nhất và quy tắc bắt buộc áp dụng cả cho quản trị viên, PR của Thái sẽ bị chặn. Để vẫn giữ quyền ghi riêng cho Thái, dùng phương án đầu hoặc thống nhất cho một thành viên tiếp nhận thay đổi của Thái, kiểm tra rồi mở PR từ fork của bạn đó để Thái duyệt. Nếu nhóm cần người duyệt độc lập có quyền ghi, phải thống nhất lại với giảng viên trước vì điều này mở rộng quyền ở kho gốc.
 
+## 6. Đổi tên nhánh trên fork cá nhân
+
+**Giữ tên nhánh nguồn trong khi PR còn mở.** Theo [hướng dẫn đổi tên nhánh của GitHub](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch), đổi tên nhánh nguồn trên GitHub sẽ đóng PR đó. Để giữ nhận xét và lịch sử trao đổi, hãy đẩy bản sửa lên cùng nhánh cho đến khi gộp. Nếu chỉ cần tên rõ hơn cho công việc tiếp theo, có thể đặt tên ngay khi tạo nhánh mới.
+
+Ví dụ, tên `docs/NIC-9-form-activity-and-screen-flow` mô tả cả sơ đồ hoạt động lẫn luồng màn hình. Đây là gợi ý đặt tên ngắn gọn theo loại công việc, mã Jira và nội dung. Tên tài khoản đã xuất hiện ở phần thông tin fork.
+
+Nếu vẫn muốn đổi tên nhánh cũ sau khi gộp và nhánh còn tồn tại, thực hiện trong **fork của người tạo nhánh**.
+
+1. Mở kho cá nhân trên GitHub. Mở danh sách nhánh rồi chọn **View all branches**.
+2. Tìm đúng nhánh công việc, chọn **… → Rename branch**, nhập tên mới rồi xác nhận **Rename branch**.
+3. Nếu máy cá nhân có bản sao của nhánh đó và `origin` trỏ đến fork, chạy các lệnh dưới đây trong thư mục dự án để đồng bộ tên. Ví dụ áp dụng khi nhánh cũ có tên `docs/thanh/NIC-9-flow`.
+
+```powershell
+git branch -m docs/thanh/NIC-9-flow docs/NIC-9-form-activity-and-screen-flow
+git fetch origin
+git branch --set-upstream-to=origin/docs/NIC-9-form-activity-and-screen-flow docs/NIC-9-form-activity-and-screen-flow
+git branch -vv
+```
+
 ## Tài liệu chính thức
 
 - [Quyền trên kho cá nhân](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/permission-levels-for-a-personal-account-repository) và [quy tắc bảo vệ nhánh](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches).

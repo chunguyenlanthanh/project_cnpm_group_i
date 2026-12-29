@@ -1,8 +1,24 @@
-# Studio · Thiết kế bố cục biểu mẫu và xem trước
+# Studio trên Odoo 19 · Nhóm I CNPM
 
-**Nhóm I CNPM · STD-MF-02 · Sprint 3 · 23–30/12/2026**
+## Phạm vi toàn dự án
 
-## Sản phẩm nhóm sẽ làm là gì?
+Giảng viên đã xác nhận **5 luồng nghiệp vụ chính và 2 luồng AI**. Các mã dưới đây theo mục 6 và 13 của `Studio/REQUIREMENTS.md`.
+
+| Luồng | Chức năng |
+|---|---|
+| STD-MF-01 | Đề xuất trường dữ liệu tùy biến. |
+| [STD-MF-02](SRS/STD-MF-02.md) | Thiết kế bố cục biểu mẫu, xem trước theo vai trò và lưu nháp. |
+| STD-MF-03 | Cấu hình kiểm tra và tuyến duyệt. |
+| STD-MF-04 | Duyệt và công bố cấu hình. |
+| STD-MF-05 | Khôi phục hoặc ngừng cấu hình. |
+| STD-MF-06 · STD-AI-01 | Chuyển mô tả tùy biến thành đề xuất cấu hình có cấu trúc (schema/DSL) để kiểm tra và duyệt. |
+| STD-MF-07 · STD-AI-02 | Gợi ý giá trị đúng kiểu cho từng trường dựa trên ngữ cảnh hồ sơ. |
+
+Hai luồng AI yêu cầu nhóm tự huấn luyện và đánh giá mô hình. Xem [quyết định về phạm vi](meetings/README.md) và [yêu cầu hồ sơ AI](SWD/CUSTOMIZATION.md).
+
+## Sprint 3 · Thiết kế bố cục biểu mẫu và xem trước (23–30/12/2026)
+
+Các sơ đồ và ca kiểm thử dưới đây tập trung vào STD-MF-02. Năm nhánh của BFD-02 là năm nhóm chức năng bên trong luồng này.
 
 Nhóm dự kiến xây một **tiện ích chạy bên trong giao diện web của Odoo**. Người có quyền thiết kế mở một biểu mẫu nghiệp vụ có sẵn, chỉnh cách sắp xếp các trường, xem thử theo từng vai trò rồi lưu bản nháp. Nhân viên sử dụng biểu mẫu để làm việc hằng ngày. Họ chỉ thấy thay đổi sau bước duyệt và công bố thuộc STD-MF-04.
 
@@ -12,11 +28,13 @@ Việc tạo khảo sát từ trang trắng, gửi đường dẫn cho người 
 
 Người thiết kế muốn đưa Tên lên đầu biểu mẫu liên hệ và chỉ hiện Điện thoại với doanh nghiệp. Họ cần xem trước với hai vai trò để chắc chắn người bị hạn chế không nhận được Email. Khi lưu, chỉ bản nháp thay đổi. Người đang dùng Odoo vẫn thấy biểu mẫu cũ.
 
-**Bắt đầu từ [luồng bốn màn hình](SRS/diagrams/FLOW-02.svg)**. Để xem cả 9 hình, mở [So-do.html](So-do.html) bằng trình duyệt từ thư mục `docs` trên máy. Khi đọc trên GitHub, chọn từng liên kết ảnh bên dưới. Mở tệp `.drawio` tương ứng trong diagrams.net để sửa hình, sau đó xuất lại SVG cùng tên.
+**Xem [sơ đồ phân rã chức năng (BFD)](SRS/diagrams/BFD-02.svg)** để nắm 5 nhóm chức năng của STD-MF-02, rồi xem [luồng bốn màn hình](SRS/diagrams/FLOW-02.svg) để hình dung cách sử dụng. Có thể chèn [ảnh PNG](SRS/diagrams/BFD-02.png) vào báo cáo hoặc mở [tệp XML](SRS/diagrams/BFD-02.xml) bằng draw.io để sửa từng ô và đường nối.
+
+Mở [So-do.html](So-do.html) bằng trình duyệt để xem cả 10 sơ đồ trên máy. BFD dùng tệp nguồn `.xml`, các sơ đồ còn lại dùng `.drawio`. Sau khi sửa, xuất lại SVG cùng tên để cập nhật trình xem.
 
 > Đây là bản thiết kế ban đầu để từng người kiểm tra, chỉnh sửa và gửi duyệt. Biểu mẫu liên hệ, hai vai trò mẫu và cách lưu là đề xuất. Nhóm chưa nghiệm thu thiết kế hoặc chạy thử tính năng STD-MF-02.
 
-**Bản in** [PDF 9 trang](reports/So-do-STD-MF-02.pdf) ghi lại bản vẽ ngày 27/12/2026. Trang 4 minh họa luồng màn hình. Khi cập nhật sơ đồ, giữ nền trắng, chữ đen, đường nét đơn giản và xuất lại ảnh cùng tên. PDF là bản chụp tại thời điểm xuất, không tự thay đổi theo tệp nguồn.
+[Bản in PDF 10 trang](reports/So-do-STD-MF-02.pdf) đã được xuất lại ngày 29/12/2026, gồm đủ các sơ đồ trong trình xem và có mục lục theo mã sơ đồ. Các nhãn luồng dùng chữ đen, không có nền che đường nối. Khi chỉnh sửa, giữ cách trình bày này và bố trí chữ cách mũi tên. Cần xuất lại SVG, PNG của BFD và PDF sau khi sửa tệp nguồn để các bản xem thống nhất.
 
 ## Phân công trong Sprint 3
 
@@ -39,5 +57,3 @@ Người thiết kế muốn đưa Tên lên đầu biểu mẫu liên hệ và 
 
 - [Kế hoạch và rủi ro](PMP/README.md) · [Biên bản rà soát](meetings/README.md) · [Báo cáo Sprint 3](reports/README.md) · [Báo cáo cá nhân](individual/README.md)
 - [Bảng Jira](https://fitngthz.atlassian.net/jira/software/projects/NIC/boards/3/backlog) · [Kho gốc](https://github.com/fitnguyenthaiz/project_cnpm_group_i) · [Giới thiệu dự án](../README.md)
-
-**Phạm vi cần xác nhận với giảng viên.** Bộ tài liệu này đi sâu vào STD-MF-02. Đề bài toàn phân hệ Studio nêu 5 luồng nghiệp vụ và 2 luồng AI. Cần xác nhận phạm vi cuối kỳ trước khi lập kế hoạch cho các luồng còn lại.

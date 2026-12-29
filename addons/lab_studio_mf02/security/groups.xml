@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="group_preview" model="res.groups">
+        <field name="name">Studio Lab – Xem trước</field>
+    </record>
+    <record id="group_preview_email" model="res.groups">
+        <field name="name">Studio Lab – Xem Email trong bản thử</field>
+        <field name="implied_ids" eval="[(4, ref('group_preview'))]"/>
+    </record>
+</odoo>
